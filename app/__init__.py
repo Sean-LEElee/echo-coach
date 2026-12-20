@@ -1,0 +1,2 @@
+"""EchoCoach backend package."""
+

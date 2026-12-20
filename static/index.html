@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1"
+    />
+    <meta name="theme-color" content="#132620" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="EchoCoach 回声口语：和一个会纠错、会追问的 AI 教练，用 5 分钟把一个真实场景说顺。"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="EchoCoach" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>EchoCoach · 英语口语陪练</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/static/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/icons/apple-touch-icon.png" />
+    <link rel="stylesheet" href="/static/css/app.css" />
+  </head>
+  <body>
+    <div id="desktop-backdrop" aria-hidden="true">
+      <span>SPEAK WITH <em>feeling.</em></span>
+    </div>
+    <div class="app-shell" id="app-shell">
+      <main id="view" class="view-root" aria-live="polite">
+        <div class="boot-screen">
+          <div class="brand-mark brand-mark--large" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <p class="boot-copy">正在准备你的口语练习…</p>
+        </div>
+      </main>
+      <nav id="bottom-nav" class="bottom-nav" aria-label="主导航"></nav>
+      <div id="sheet-root"></div>
+      <div id="toast-root" class="toast-root" role="status" aria-live="polite"></div>
+    </div>
+    <audio id="global-audio" playsinline preload="auto"></audio>
+    <script type="module" src="/static/js/app.js"></script>
+  </body>
+</html>

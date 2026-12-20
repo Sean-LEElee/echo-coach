@@ -1,0 +1,13 @@
+{
+  "name": "echo-coach",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "EchoCoach — a two-day AI English speaking coach MVP (mobile PWA + FastAPI).",
+  "scripts": {
+    "test:ui": "node tests/ui-check.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

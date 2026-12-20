@@ -1,0 +1,22 @@
+# Free local microphone ASR (faster-whisper small.en) — optional extra.
+# Tested on Windows x64 / Python 3.12 with the exact pins below.
+# Install: .\.venv\Scripts\python -m pip install -r requirements-local-asr.txt
+# Then download the model once: .\.venv\Scripts\python -m scripts.setup_local_asr
+# No ASR API key or per-minute fee is required after installation.
+ctranslate2==4.9.4
+faster-whisper==1.2.1
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+# faster-whisper 1.2.1 needs PyAV 16.x; av 19 removed metadata_errors.
+av==16.1.0
+onnxruntime==1.32.0
+numpy==2.5.5
+protobuf==7.37.1
+flatbuffers==26.12.11
+filelock==4.7.0
+fsspec==2026.9.0
+pyyaml==6.0.5
+requests==2.34.2
+urllib3==2.8.1
+charset-normalizer==3.5.3
+tqdm==4.70.2

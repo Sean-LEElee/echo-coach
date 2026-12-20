@@ -1,0 +1,15 @@
+.venv/
+.venv2/
+.deps/
+.tmp/
+.models/
+.npm-cache/
+.piptmp*/
+node_modules/
+test-results/
+tests/
+docs/
+.git/
+.env
+.env.*
+!.env.example
