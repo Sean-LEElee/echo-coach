@@ -2,6 +2,8 @@
 
 > 版本：v0.3.1 · 48 小时 MVP · 独立教学演示项目，与 Speak 官方无关
 
+GitHub 仓库：<https://github.com/Sean-LEElee/echo-coach>
+
 这是一个**移动端 AI 口语陪练 PWA**：用 Speak 的录屏反推产品结构，重新设计并实现了一个从“首次注册”到“看见进步”的完整学习闭环。
 
 ## 1. 最快的验收方式（零 Key、免配置，约 5 分钟）

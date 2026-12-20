@@ -1,5 +1,7 @@
 # EchoCoach · 回声口语
 
+[![tests](https://github.com/Sean-LEElee/echo-coach/actions/workflows/tests.yml/badge.svg)](https://github.com/Sean-LEElee/echo-coach/actions/workflows/tests.yml)
+
 > 48 小时 MVP 的 v0.3.1：**欢迎页 + 本机账号登录/注册 → 学习诊断与 7 天路径 → 自动错题复习 → Pro 原型**，接入真正免费的 **智谱 GLM-4.7-Flash** 与**本机 Whisper 麦克风识别**。
 
 > **只想知道怎么打开、看哪里？** 先看 [START_HERE_INTERVIEWER.md](START_HERE_INTERVIEWER.md)（面试官查看指南）。
